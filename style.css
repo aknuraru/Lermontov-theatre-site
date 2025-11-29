@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #8b0000, #b22222);
+    color: white;
+    text-align: center;
+    padding: 2em 1em;
+}
+
+h1 {
+    margin-bottom: 0.3em;
+}
+
+main {
+    padding: 2em 1em;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 3em;
+}
+
+.video-container, .map-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 1em;
+}
+
+iframe {
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+.ticket-button {
+    display: inline-block;
+    background-color: #8b0000;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ticket-button:hover {
+    background-color: #b22222;
+    transform: scale(1.05);
+}
+
+footer {
+    background: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 1em;
+}
